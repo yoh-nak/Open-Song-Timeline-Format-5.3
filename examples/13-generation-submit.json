@@ -1,0 +1,89 @@
+{
+  "protocol": "OSTF-Generation-Exchange",
+  "protocolVersion": "1.0.0",
+  "messageId": "message-submit-tone",
+  "operation": "submit",
+  "payload": {
+    "idempotencyKey": "idempotency-tone-v1",
+    "request": {
+      "id": "request-tone",
+      "baseContextId": "ctx-base",
+      "operation": "generate",
+      "outputMode": "audio",
+      "scope": {
+        "kind": "project",
+        "target": {
+          "contextId": "ctx-base",
+          "wholeProject": true
+        },
+        "readContext": [],
+        "protected": []
+      },
+      "prompt": {
+        "text": "Create one second of A4 as an isolated PCM tone. Supply an acoustic note and waveform that permit a later pitch shift. Preserve the Score. This is a synthetic specification example, not a singer request.",
+        "language": "en"
+      },
+      "conditioning": [],
+      "outputRequirements": [
+        {
+          "id": "output-audio",
+          "priority": "required",
+          "kind": "audio",
+          "granularity": "note",
+          "coverage": "complete",
+          "audioFormat": {
+            "container": "wav",
+            "sampleFormat": "pcm-s16le",
+            "sampleRateHz": 48000,
+            "channels": 1
+          }
+        }
+      ],
+      "editRequirements": [
+        {
+          "id": "edit-pitch",
+          "priority": "required",
+          "outputRequirementId": "output-audio",
+          "action": "pitch-shift",
+          "method": "public-dsp",
+          "materialDomain": "monophonic",
+          "coverage": "complete"
+        }
+      ],
+      "constraints": [
+        {
+          "id": "keep-score",
+          "priority": "required",
+          "kind": "preserve",
+          "criterion": "Keep all Score JSON values unchanged.",
+          "selection": {
+            "contextId": "ctx-base",
+            "jsonPointers": [
+              {
+                "document": "score",
+                "pointer": ""
+              }
+            ]
+          },
+          "aspects": [
+            "score-data"
+          ],
+          "comparison": "json-value-equal",
+          "evaluator": "host"
+        }
+      ],
+      "candidateCount": 1,
+      "engineCapabilityId": "cap-tone-fixture",
+      "offerId": "offer-tone"
+    },
+    "requestBytesBase64": "ewogICJpZCI6ICJyZXF1ZXN0LXRvbmUiLAogICJiYXNlQ29udGV4dElkIjogImN0eC1iYXNlIiwKICAib3BlcmF0aW9uIjogImdlbmVyYXRlIiwKICAib3V0cHV0TW9kZSI6ICJhdWRpbyIsCiAgInNjb3BlIjogewogICAgImtpbmQiOiAicHJvamVjdCIsCiAgICAidGFyZ2V0IjogewogICAgICAiY29udGV4dElkIjogImN0eC1iYXNlIiwKICAgICAgIndob2xlUHJvamVjdCI6IHRydWUKICAgIH0sCiAgICAicmVhZENvbnRleHQiOiBbXSwKICAgICJwcm90ZWN0ZWQiOiBbXQogIH0sCiAgInByb21wdCI6IHsKICAgICJ0ZXh0IjogIkNyZWF0ZSBvbmUgc2Vjb25kIG9mIEE0IGFzIGFuIGlzb2xhdGVkIFBDTSB0b25lLiBTdXBwbHkgYW4gYWNvdXN0aWMgbm90ZSBhbmQgd2F2ZWZvcm0gdGhhdCBwZXJtaXQgYSBsYXRlciBwaXRjaCBzaGlmdC4gUHJlc2VydmUgdGhlIFNjb3JlLiBUaGlzIGlzIGEgc3ludGhldGljIHNwZWNpZmljYXRpb24gZXhhbXBsZSwgbm90IGEgc2luZ2VyIHJlcXVlc3QuIiwKICAgICJsYW5ndWFnZSI6ICJlbiIKICB9LAogICJjb25kaXRpb25pbmciOiBbXSwKICAib3V0cHV0UmVxdWlyZW1lbnRzIjogWwogICAgewogICAgICAiaWQiOiAib3V0cHV0LWF1ZGlvIiwKICAgICAgInByaW9yaXR5IjogInJlcXVpcmVkIiwKICAgICAgImtpbmQiOiAiYXVkaW8iLAogICAgICAiZ3JhbnVsYXJpdHkiOiAibm90ZSIsCiAgICAgICJjb3ZlcmFnZSI6ICJjb21wbGV0ZSIsCiAgICAgICJhdWRpb0Zvcm1hdCI6IHsKICAgICAgICAiY29udGFpbmVyIjogIndhdiIsCiAgICAgICAgInNhbXBsZUZvcm1hdCI6ICJwY20tczE2bGUiLAogICAgICAgICJzYW1wbGVSYXRlSHoiOiA0ODAwMCwKICAgICAgICAiY2hhbm5lbHMiOiAxCiAgICAgIH0KICAgIH0KICBdLAogICJlZGl0UmVxdWlyZW1lbnRzIjogWwogICAgewogICAgICAiaWQiOiAiZWRpdC1waXRjaCIsCiAgICAgICJwcmlvcml0eSI6ICJyZXF1aXJlZCIsCiAgICAgICJvdXRwdXRSZXF1aXJlbWVudElkIjogIm91dHB1dC1hdWRpbyIsCiAgICAgICJhY3Rpb24iOiAicGl0Y2gtc2hpZnQiLAogICAgICAibWV0aG9kIjogInB1YmxpYy1kc3AiLAogICAgICAibWF0ZXJpYWxEb21haW4iOiAibW9ub3Bob25pYyIsCiAgICAgICJjb3ZlcmFnZSI6ICJjb21wbGV0ZSIKICAgIH0KICBdLAogICJjb25zdHJhaW50cyI6IFsKICAgIHsKICAgICAgImlkIjogImtlZXAtc2NvcmUiLAogICAgICAicHJpb3JpdHkiOiAicmVxdWlyZWQiLAogICAgICAia2luZCI6ICJwcmVzZXJ2ZSIsCiAgICAgICJjcml0ZXJpb24iOiAiS2VlcCBhbGwgU2NvcmUgSlNPTiB2YWx1ZXMgdW5jaGFuZ2VkLiIsCiAgICAgICJzZWxlY3Rpb24iOiB7CiAgICAgICAgImNvbnRleHRJZCI6ICJjdHgtYmFzZSIsCiAgICAgICAgImpzb25Qb2ludGVycyI6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgImRvY3VtZW50IjogInNjb3JlIiwKICAgICAgICAgICAgInBvaW50ZXIiOiAiIgogICAgICAgICAgfQogICAgICAgIF0KICAgICAgfSwKICAgICAgImFzcGVjdHMiOiBbCiAgICAgICAgInNjb3JlLWRhdGEiCiAgICAgIF0sCiAgICAgICJjb21wYXJpc29uIjogImpzb24tdmFsdWUtZXF1YWwiLAogICAgICAiZXZhbHVhdG9yIjogImhvc3QiCiAgICB9CiAgXSwKICAiY2FuZGlkYXRlQ291bnQiOiAxLAogICJlbmdpbmVDYXBhYmlsaXR5SWQiOiAiY2FwLXRvbmUtZml4dHVyZSIsCiAgIm9mZmVySWQiOiAib2ZmZXItdG9uZSIKfQo=",
+    "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+    "requestByteLength": 1727,
+    "requestProject": {
+      "uri": "./04-request-and-staged-candidate.ostfp",
+      "sha256": "6d9c3b54f4b8812230cacf79f5aa08e65f61d48b0ec7eac9e71f9640b14fb28e",
+      "byteLength": 10752,
+      "mediaType": "application/vnd.ostf-project+zip"
+    }
+  }
+}

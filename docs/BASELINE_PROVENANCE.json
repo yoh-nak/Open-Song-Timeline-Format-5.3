@@ -1,0 +1,771 @@
+{
+  "release": "5.3.0",
+  "baselineRelease": "5.2.0",
+  "baselineArchive": "inherited/OSTF_5.2.0_GitHub_Release.zip",
+  "baselineArchiveSha256": "41b159dce8d07b0697d704ca97bb0e1ea6d357ce4f4eaab2ea2c93170f67d427",
+  "baselineArchiveBytes": 2453592,
+  "baselineLibraryFileId": "libfile_fde3_f-77a43f745354819195f65506b48c2beb_f9273134a8a08191a8c9eb3e42752189",
+  "baselineLibraryVersion": 2,
+  "preservedSchemas": [
+    {
+      "path": "schema/ostf-4.3.0.schema.json",
+      "sha256": "72bf44666b42a760c883fbfa87e1da891467768032ee8e96fbee9fb47f673fc7"
+    },
+    {
+      "path": "schema/ostf-5.0.0.schema.json",
+      "sha256": "616f003c90c54bcfa8a2334d38027c4a96ea608456a48a53cccafd0d82741bc8"
+    },
+    {
+      "path": "schema/ostf-5.1.0.schema.json",
+      "sha256": "51028ca8e793104bae3a9d11cae0ea516b37100328ab526c9b3884f31848ed08"
+    },
+    {
+      "path": "schema/ostf-5.2.0.schema.json",
+      "sha256": "0487fe2550ec2dff05688173ad4f601a379843bdb94506843b9935c9ae8e337b"
+    },
+    {
+      "path": "schema/ostf-audio-model-1.0.schema.json",
+      "sha256": "938057966a2896f1d2ba1174049702f78c26232e8249feeb8739332803b4db8f"
+    },
+    {
+      "path": "schema/ostf-common-1.0.schema.json",
+      "sha256": "1c35e826bce0700e84dcfbf944d4545ce18e202ff6c0dffad72f510339805678"
+    },
+    {
+      "path": "schema/ostf-distributed-session-0.2.schema.json",
+      "sha256": "f79832adea0e48d6042c820a7d7a51e7a7288944bde833e255ce96c22b5ed0e7"
+    },
+    {
+      "path": "schema/ostf-distributed-session-0.3.schema.json",
+      "sha256": "391149b9cffda1e5f79deada00c1f0da3bd17c372b08dab777bcd8f14b2134f8"
+    },
+    {
+      "path": "schema/ostf-distributed-session-0.4.schema.json",
+      "sha256": "b491fff5730a01dfbe8f6a554fa91851553c619cf7b1e3ccfda07a68ec56d95f"
+    },
+    {
+      "path": "schema/ostf-distributed-session-0.5.schema.json",
+      "sha256": "220bad308690f8f45f49ff81915738d4fc97cf400b072cd2d4930d2f8cec31c2"
+    },
+    {
+      "path": "schema/ostf-interchange-1.0.schema.json",
+      "sha256": "c370d2dd5142448ff29d43bae37b9731cf7eb2bf2a1f4b187b49cc9b387bc54d"
+    },
+    {
+      "path": "schema/ostf-musical-model-1.0.schema.json",
+      "sha256": "8ce98dd9918d4967d9f131e5a703a7b01fe775be92b4c5d945f31c1dd2223b78"
+    },
+    {
+      "path": "schema/ostf-notation-1.0.schema.json",
+      "sha256": "93c2976f7b5ad626cb10e7817177f08db54cba756d8696769c873f05ca6b7e13"
+    },
+    {
+      "path": "schema/ostf-package-manifest-1.0.schema.json",
+      "sha256": "e07002207f845387e73bd569ed7911a58dc59b47973785f5a64aefa40e4b4056"
+    },
+    {
+      "path": "schema/ostf-package-manifest-1.1.schema.json",
+      "sha256": "1920398a88a18ec38af94870d8c618c83559f492a4e816215e52a413101614d5"
+    },
+    {
+      "path": "schema/ostf-package-manifest-1.2.schema.json",
+      "sha256": "80f54912f8b0201505cf1c7a55717543f94a3330506bdacd5ba3a6a93f2ea4b7"
+    },
+    {
+      "path": "schema/ostf-plugin-context-1.0.schema.json",
+      "sha256": "a7902770e108c601a0bc144a23d5c85e91677689675e1f1fe0805d73edccc598"
+    },
+    {
+      "path": "schema/ostf-plugin-context-1.1.schema.json",
+      "sha256": "759f64511adf339ee5bdbad5d37d9ec46f2713997fb50aaa694a5387dc888b2c"
+    },
+    {
+      "path": "schema/ostf-plugin-context-1.2.schema.json",
+      "sha256": "c863523caa1d447042fd4a556afc8d68339bc7348f94e16fae9e5c8853a9e00d"
+    },
+    {
+      "path": "schema/ostf-production-session-0.2.schema.json",
+      "sha256": "1ac57129bfc1def9d5e1529b32d3905495c86e0d0b1f7530199a4dce72037e29"
+    },
+    {
+      "path": "schema/ostf-production-session-0.3.schema.json",
+      "sha256": "5bc4e273f264becde46d940892eb58e17b145c1522d192500c305730f59b6047"
+    },
+    {
+      "path": "schema/ostf-production-session-0.4.schema.json",
+      "sha256": "bf608f6578f69c1419ec357d10d25c6395c16645e41774f4531e1a13d8b5ed2d"
+    },
+    {
+      "path": "schema/ostf-production-session-0.5.schema.json",
+      "sha256": "e3419b4eb7efceb8d65bb378e9693bfbddfd04392db6918ff23a6de172587188"
+    },
+    {
+      "path": "schema/ostf-special-tracks-1.0.schema.json",
+      "sha256": "2a3d75884706f5a64a114ab28df9bfd1b66f77115454baed9df067a2db84b634"
+    }
+  ],
+  "generationPolicy": "New family schemas are authored copies with named discriminator/version/manifest changes. The 24 baseline schema files and original release ZIP are copied without edits.",
+  "validationPolicy": "No tests, schema validation, DAW/DSP/AI/converter execution or interoperability verification were run for 5.3 at the publisher's instruction. Byte hashes and inventory are produced as packaging metadata, not validation results.",
+  "manualAssembly": {
+    "destination": "docs/COMPLETE_MANUAL.md",
+    "currentSourceCount": 7,
+    "currentSources": [
+      {
+        "source": "docs/SPECIFICATION.md",
+        "sha256": "c0db9282b932185070dfc7856b9bf70315484bf2028c6f083550c94ab52f364c",
+        "anchor": "current53-specification"
+      },
+      {
+        "source": "docs/GENERATIVE_MUSIC.md",
+        "sha256": "bab732c75b04fe56499e26d1d0459c888860a1e711f97cb7006701580d383154",
+        "anchor": "current53-generative-music"
+      },
+      {
+        "source": "docs/EDITABILITY.md",
+        "sha256": "ec0f28b29e3068967deea3ad66a8478a397c5e9ceeaf6a14af3acf4a989edb35",
+        "anchor": "current53-editability"
+      },
+      {
+        "source": "docs/GENERATION_EXCHANGE.md",
+        "sha256": "895f61d565fd3f778026dfa2383c7c3b3d683b22eaf6087b36db5da1c2079a52",
+        "anchor": "current53-generation-exchange"
+      },
+      {
+        "source": "docs/PACKAGE_AND_MIGRATION.md",
+        "sha256": "ee550268e32a1727734386c8289f7cbdb962927c61fc108673df85d8e24cd09f",
+        "anchor": "current53-package-and-migration"
+      },
+      {
+        "source": "docs/CONFORMANCE.md",
+        "sha256": "34b5e171695b55764864dbdae4f92893fa1e2ea94984f093d337f83045877573",
+        "anchor": "current53-conformance"
+      },
+      {
+        "source": "docs/REFERENCES.md",
+        "sha256": "c6544968011f9f7f7826dfdca85b68ba692fe827f630add04de83e5502fd755c",
+        "anchor": "current53-references"
+      }
+    ],
+    "baselineSource": {
+      "archive": "inherited/OSTF_5.2.0_GitHub_Release.zip",
+      "member": "docs/COMPLETE_MANUAL.md",
+      "sha256": "39b2fdd26eb463f9b15795c8686e6f988e3c7e2b5ac1d26a3be6c12f27dd1e35"
+    },
+    "baselineBodyPolicy": "Complete body retained; historical local Markdown navigation is version-preserving, with archive-member labels for non-standalone files.",
+    "historicalNavigationChanges": [
+      {
+        "from": "COMPLETE_MANUAL.ja.md",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "PARAMETER_REFERENCE.md",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "EXAMPLES_GUIDE.md",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "SPECIFICATION.md",
+        "to": "#source-docs-specification-md"
+      },
+      {
+        "from": "COMPLETE_MANUAL.md#source-inherited-5-1-docs-specification-md",
+        "to": "#source-inherited-5-1-docs-specification-md"
+      },
+      {
+        "from": "COMPLETE_MANUAL.md#source-inherited-5-1-docs-complete-manual-md",
+        "to": "#source-inherited-5-1-docs-complete-manual-md"
+      },
+      {
+        "from": "COMPLETE_MANUAL.md#source-inherited-4-3-docs-specification-md",
+        "to": "#source-inherited-4-3-docs-specification-md"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "COMPLETE_MANUAL.md#source-inherited-5-1-docs-distributed-session-0-4-specification-md",
+        "to": "#source-inherited-5-1-docs-distributed-session-0-4-specification-md"
+      },
+      {
+        "from": "COMPLETE_MANUAL.md#source-inherited-5-1-docs-plugin-exchange-protocol-md",
+        "to": "#source-inherited-5-1-docs-plugin-exchange-protocol-md"
+      },
+      {
+        "from": "../RELEASE_NOTES.md",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "MUSICAL_MODEL.md",
+        "to": "#source-docs-musical-model-md"
+      },
+      {
+        "from": "NOTATION.md",
+        "to": "#source-docs-notation-md"
+      },
+      {
+        "from": "INTERCHANGE.md",
+        "to": "#source-docs-interchange-md"
+      },
+      {
+        "from": "AUDIO_MODEL.md",
+        "to": "#source-docs-audio-model-md"
+      },
+      {
+        "from": "SPECIAL_TRACKS.md",
+        "to": "#source-docs-special-tracks-md"
+      },
+      {
+        "from": "MUSICXML_MAPPING.md",
+        "to": "#source-docs-musicxml-mapping-md"
+      },
+      {
+        "from": "PACKAGE_AND_MIGRATION.md",
+        "to": "#source-docs-package-and-migration-md"
+      },
+      {
+        "from": "COMPLETE_MANUAL.md#source-inherited-5-1-docs-package-specification-md",
+        "to": "#source-inherited-5-1-docs-package-specification-md"
+      },
+      {
+        "from": "COMPLETE_MANUAL.md#source-inherited-5-1-docs-security-md",
+        "to": "#source-inherited-5-1-docs-security-md"
+      },
+      {
+        "from": "SPECIAL_TRACKS_COMPATIBILITY.json",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "CONFORMANCE.md",
+        "to": "#source-docs-conformance-md"
+      },
+      {
+        "from": "REFERENCES.md",
+        "to": "#source-docs-references-md"
+      },
+      {
+        "from": "BASELINE_PROVENANCE.json",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      },
+      {
+        "from": "../inherited/OSTF_5.1.0_GitHub_Release.zip",
+        "to": "../inherited/OSTF_5.2.0_GitHub_Release.zip"
+      }
+    ],
+    "verificationPerformed": false
+  }
+}

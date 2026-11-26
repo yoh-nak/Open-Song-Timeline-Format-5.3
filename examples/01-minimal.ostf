@@ -1,0 +1,48 @@
+{
+  "format": "OSTF",
+  "version": "5.3.0",
+  "ppq": 480,
+  "song": {
+    "title": "Minimal OSTF 5.3 without generation companion"
+  },
+  "timeline": {
+    "sections": [
+      {
+        "id": "A",
+        "name": "A",
+        "start": 0,
+        "duration": 960
+      }
+    ],
+    "tempoChanges": [
+      {
+        "at": 0,
+        "bpm": 120
+      }
+    ],
+    "meterChanges": [
+      {
+        "at": 0,
+        "numerator": 2,
+        "denominator": 4
+      }
+    ]
+  },
+  "harmony": {
+    "chords": [],
+    "scales": []
+  },
+  "tracks": [],
+  "soundSlots": [],
+  "lyrics": {
+    "documents": [],
+    "phrases": [],
+    "units": [],
+    "alignments": []
+  },
+  "resources": [],
+  "document": {
+    "id": "doc-audio-only",
+    "revisionId": "r0"
+  }
+}

@@ -1,0 +1,1453 @@
+{
+  "catalogFormat": "OSTF-5.3-Authored-Examples",
+  "catalogVersion": "1.0.0",
+  "releaseVersion": "5.3.0",
+  "purpose": "Authored reference examples and expected behaviors, not executable tests or verified implementation results.",
+  "verification": {
+    "executed": false,
+    "schemaValidationExecuted": false,
+    "engineExecutionPerformed": false,
+    "audioRenderingTestPerformed": false
+  },
+  "physicalExampleCount": 13,
+  "examples": [
+    {
+      "path": "examples/01-minimal.ostf",
+      "title": "Minimal current Score",
+      "features": [
+        "score-5.3",
+        "optional-companions"
+      ],
+      "description": "No Production or Generative companion is required merely to author a 5.3 Score.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "088efbe2ae26151ffda10d9e007078dc18ad89b14412d4bc51f631d150d35573",
+      "byteLength": 753,
+      "witnesses": []
+    },
+    {
+      "path": "examples/02-generated-audio-no-midi.ostfp",
+      "title": "Actual waveform with zero Core MIDI notes",
+      "features": [
+        "audio-without-midi",
+        "production-playback",
+        "audio-model-generated-source"
+      ],
+      "description": "One actual synthetic A4 WAV uses Production and Audio Model without requiring Core notes or any Generative companion.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "152fd30641091a99900cc2318af567bacdeb60b3300191f983179155c9114859",
+      "byteLength": 5196,
+      "witnesses": []
+    },
+    {
+      "path": "examples/03-inherited-hybrid-notation-audio.ostfp",
+      "title": "Notation, Core note and generated audio",
+      "features": [
+        "notation",
+        "core-note",
+        "audio-model-mapping",
+        "inherited-hybrid"
+      ],
+      "description": "The 5.2 hybrid fixture retains its native notation/Core/Audio Model connections with explicit 5.3 family bindings.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "b04cdcd67a8c4c76b24972dfd73a5968887c5578e04405bb5d63c7aa24e6f476",
+      "byteLength": 8885,
+      "witnesses": []
+    },
+    {
+      "path": "examples/04-request-and-staged-candidate.ostfp",
+      "title": "Request and staged editable audio candidate",
+      "features": [
+        "generation-request",
+        "frozen-contexts",
+        "audio-without-midi",
+        "public-dsp-editability",
+        "candidate-not-adopted"
+      ],
+      "description": "The active project is the original empty audio channel. A complete real-WAV candidate is preserved in a separate context and does not play automatically.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "6d9c3b54f4b8812230cacf79f5aa08e65f61d48b0ec7eac9e71f9640b14fb28e",
+      "byteLength": 10752,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/requests/0"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/candidates/0"
+        }
+      ],
+      "expectedBehavior": "Opening or receiving the candidate leaves the active base and playback unchanged."
+    },
+    {
+      "path": "examples/05-adopted-editable-audio.ostfp",
+      "title": "Adopted audio and later pitch-edit plan",
+      "features": [
+        "atomic-adoption-receipt",
+        "active-context-output",
+        "generated-source",
+        "unrendered-pitch-shift",
+        "original-waveform-retained"
+      ],
+      "description": "The active Score/Production bytes now equal the candidate snapshot. Original generated A4 plays; the separate +200-cent edit plan is preserved without running a DSP engine.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "97d432c551d62d10836c631bdf25cdd8eac15c06d3ad19f558bfef0be3314720",
+      "byteLength": 14645,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/adoptions/0"
+        },
+        {
+          "member": "production.json",
+          "pointer": "/audioModel/editPlans/0"
+        }
+      ]
+    },
+    {
+      "path": "examples/06-vocal-hybrid-and-lyrics-requests.ostfp",
+      "title": "Editable sung-melody and lyric-regeneration requests",
+      "features": [
+        "lyrics",
+        "three-voices",
+        "special-tracks",
+        "hybrid-generation",
+        "phoneme-alignment-required",
+        "lyrics-regeneration",
+        "desired-symbolic-context",
+        "symbolic-score-data",
+        "base-selection"
+      ],
+      "description": "Three unexecuted requests cover editable singing, shared-lyric regeneration and symbolic harmony using actual native lyric/Voice/phoneme data. No candidate, singer engine, audio performance or successful vocal edit is fabricated.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "ab76bc687742cdfb0d900901c83bd280e7ed402d611d1b1c373017ad7bc7eff0",
+      "byteLength": 11200,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/requests"
+        },
+        {
+          "member": "score.ostf",
+          "pointer": "/lyrics/voices"
+        },
+        {
+          "member": "score.ostf",
+          "pointer": "/specialTracks"
+        }
+      ],
+      "expectedBehavior": "A capable singing engine must fulfill the required voice-audio and editability contracts before any candidate can be ordinarily accepted."
+    },
+    {
+      "path": "examples/07-stems-and-mixture-limits.ostfp",
+      "title": "Generated stems, mixture and honest editability limits",
+      "features": [
+        "independent-stem-waveforms",
+        "mixture-not-separated",
+        "no-double-playback",
+        "multi-instrument-mixture-request"
+      ],
+      "description": "Independent synthetic stem waveforms are present, but no complete per-note mixture isolation or residual reconstruction claim is made. A request for full mixed-note editing remains unexecuted.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "b6db4c5c13631abc953bdaf46edcba2f0af98befc21147af6ee97a8ac8ceb1db",
+      "byteLength": 327789,
+      "witnesses": [
+        {
+          "member": "production.json",
+          "pointer": "/audioModel/objects"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/requests/0/editRequirements"
+        }
+      ]
+    },
+    {
+      "path": "examples/08-partial-audio-regeneration.ostfp",
+      "title": "Partial regeneration and protected neighborhoods",
+      "features": [
+        "source-frame-selection",
+        "read-context",
+        "protected-neighborhoods",
+        "boundary-contract",
+        "unexecuted-request"
+      ],
+      "description": "The middle 24,000 source frames are writable. The surrounding 12,000 frames on each side are protected. No candidate, seam quality or completed regeneration is asserted.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "c21e40c66121115b0b13a801bd99f952eeb8716de4a9a77167561547b6d5f23d",
+      "byteLength": 11506,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/requests/0/scope"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/requests/0/constraints"
+        }
+      ]
+    },
+    {
+      "path": "examples/09-engine-continuity.ostfp",
+      "title": "Engine continuity and stored inputs without availability claims",
+      "features": [
+        "engine-state-preservation",
+        "engine-scoped-identity",
+        "reproducibility-request",
+        "stored-real-waveform",
+        "unexecuted-request"
+      ],
+      "description": "Small real JSON resources preserve an inert private recipe and parameters. No model, compatible engine, deterministic recreation or successful identity matching is claimed.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "24ebb5ed89d60715600f3a4611a4958c135d2548fb6607d3b8c53c75e781ea90",
+      "byteLength": 12488,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/requests/0/constraints/0/continuity"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/requests/0/reproducibility"
+        }
+      ]
+    },
+    {
+      "path": "examples/10-required-editability-unavailable.ostfp",
+      "title": "Required unknown blocks adoption; unsupported requirements block submission",
+      "features": [
+        "required-unknown",
+        "private-state-unavailable",
+        "candidate-preserved",
+        "adoption-rejected",
+        "unsupported-offer-request"
+      ],
+      "description": "One diagnostic candidate has a real WAV and unknown required resynthesis capability. A second saved Request asks the tone offer for unsupported lyric replacement and is suitable only for a rejected submission example.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "1651bd9466a9650a073de50c180f71713fb27e4b016922a1a1f22f227a7294bc",
+      "byteLength": 10678,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/candidates/0/assessments"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/adoptions/0"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/requests/1"
+        }
+      ],
+      "expectedBehavior": "Keep the active base. Do not turn required unknown into met; reject the second Request before running the incompatible offer."
+    },
+    {
+      "path": "examples/11-stale-base-rejection.ostfp",
+      "title": "Stale base rejected while preserving human edits and the candidate",
+      "features": [
+        "stale-base",
+        "exact-input-pins",
+        "human-edit-preserved",
+        "adoption-rejected",
+        "candidate-retained"
+      ],
+      "description": "The active music state is the later human revision. The old candidate remains attached to its exact old base and cannot overwrite that revision.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "2c2fa0fbd28a6bf40a758780d071e29236d1958af6b1861b02627715159887c2",
+      "byteLength": 12703,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/activeContextId"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/adoptions/0"
+        }
+      ]
+    },
+    {
+      "path": "examples/12-candidate-delivery.ostfp",
+      "title": "Portable candidate result project, without host adoption",
+      "features": [
+        "candidate-publication",
+        "complete-result-project",
+        "output-context-active",
+        "no-host-adoption"
+      ],
+      "description": "This standalone result artifact exposes the candidate output as its active state, as required for wire delivery. Its creation does not change another host project, and no host adoption receipt is present.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "d48d947c8300ed5176330f7e1f45aa68bb184e45e118ab6c41b670e5642c6f52",
+      "byteLength": 14538,
+      "witnesses": [
+        {
+          "member": "generation.json",
+          "pointer": "/candidates/0"
+        },
+        {
+          "member": "generation.json",
+          "pointer": "/adoptions"
+        }
+      ]
+    },
+    {
+      "path": "examples/13-generation-submit.json",
+      "title": "Exact-byte native submission",
+      "features": [
+        "native-submit",
+        "exact-request-bytes",
+        "request-project-digest",
+        "selected-engine-offer"
+      ],
+      "description": "Standalone wire message with actual base64 Request bytes and the actual byte hash of example 04. It is authored data, not a transmitted request.",
+      "authorship": "authored-fixture",
+      "runtimeExecuted": false,
+      "verificationExecuted": false,
+      "sha256": "5462044d9a2e17564e5ccf945e48ab8ba5284f99dbdd6ea24f919b2bfa40adb5",
+      "byteLength": 4931,
+      "witnesses": [
+        {
+          "member": null,
+          "pointer": "/payload/requestBytesBase64"
+        },
+        {
+          "member": null,
+          "pointer": "/payload/requestProject"
+        }
+      ]
+    }
+  ],
+  "embeddedExchangeExamples": {
+    "context": "These are hand-authored expected message traces, not captured service traffic. Alternative branches are mutually exclusive and must not be concatenated into one job history.",
+    "uriResolution": "Embedded message artifact URIs resolve relative to this docs/EXAMPLE_CATALOG.json file. The standalone submit file resolves its artifact URI relative to examples/.",
+    "scenarios": [
+      {
+        "id": "normal-success-and-replay",
+        "description": "Complete successful computation trace, candidate publication, same-key replay and late cancellation. Host adoption is a separate example 05.",
+        "messages": [
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "message-capabilities-request",
+            "operation": "capabilitiesRequest",
+            "payload": {
+              "operations": [
+                "generate"
+              ],
+              "outputModes": [
+                "audio"
+              ]
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "message-capabilities-response",
+            "operation": "capabilitiesResponse",
+            "payload": {
+              "coverage": "filtered",
+              "capabilities": [
+                {
+                  "id": "cap-tone-fixture",
+                  "engine": {
+                    "id": "org.ostf.example.synthetic-tone",
+                    "version": "1.0.0"
+                  },
+                  "declarationBasis": "authored-fixture",
+                  "description": "Illustrative contract data; no installed or executed AI engine is asserted.",
+                  "offers": [
+                    {
+                      "id": "offer-tone",
+                      "operations": [
+                        "generate",
+                        "regenerate",
+                        "transform"
+                      ],
+                      "outputModes": [
+                        "audio"
+                      ],
+                      "materialDomains": [
+                        "monophonic"
+                      ],
+                      "conditioningKinds": [
+                        "audio",
+                        "score"
+                      ],
+                      "outputKinds": [
+                        "audio"
+                      ],
+                      "granularities": [
+                        "part",
+                        "note"
+                      ],
+                      "editSupport": [
+                        {
+                          "action": "pitch-shift",
+                          "methods": [
+                            "public-dsp"
+                          ],
+                          "granularities": [
+                            "part",
+                            "note"
+                          ],
+                          "limitations": [
+                            "A supported processor is required; this fixture does not supply or execute one."
+                          ]
+                        }
+                      ],
+                      "constraintKinds": [
+                        "preserve",
+                        "boundary"
+                      ],
+                      "audioFormats": [
+                        {
+                          "container": "wav",
+                          "sampleFormat": "pcm-s16le",
+                          "sampleRateHz": 48000,
+                          "channels": 1
+                        }
+                      ],
+                      "maxCandidateCount": 1,
+                      "maxDurationSeconds": 1,
+                      "limitations": [
+                        "Synthetic tone examples only; no vocal, polyphonic or timbre identity capability is claimed."
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "resources": []
+            },
+            "inReplyTo": "message-capabilities-request"
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "message-submit-tone",
+            "operation": "submit",
+            "payload": {
+              "idempotencyKey": "idempotency-tone-v1",
+              "request": {
+                "id": "request-tone",
+                "baseContextId": "ctx-base",
+                "operation": "generate",
+                "outputMode": "audio",
+                "scope": {
+                  "kind": "project",
+                  "target": {
+                    "contextId": "ctx-base",
+                    "wholeProject": true
+                  },
+                  "readContext": [],
+                  "protected": []
+                },
+                "prompt": {
+                  "text": "Create one second of A4 as an isolated PCM tone. Supply an acoustic note and waveform that permit a later pitch shift. Preserve the Score. This is a synthetic specification example, not a singer request.",
+                  "language": "en"
+                },
+                "conditioning": [],
+                "outputRequirements": [
+                  {
+                    "id": "output-audio",
+                    "priority": "required",
+                    "kind": "audio",
+                    "granularity": "note",
+                    "coverage": "complete",
+                    "audioFormat": {
+                      "container": "wav",
+                      "sampleFormat": "pcm-s16le",
+                      "sampleRateHz": 48000,
+                      "channels": 1
+                    }
+                  }
+                ],
+                "editRequirements": [
+                  {
+                    "id": "edit-pitch",
+                    "priority": "required",
+                    "outputRequirementId": "output-audio",
+                    "action": "pitch-shift",
+                    "method": "public-dsp",
+                    "materialDomain": "monophonic",
+                    "coverage": "complete"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "keep-score",
+                    "priority": "required",
+                    "kind": "preserve",
+                    "criterion": "Keep all Score JSON values unchanged.",
+                    "selection": {
+                      "contextId": "ctx-base",
+                      "jsonPointers": [
+                        {
+                          "document": "score",
+                          "pointer": ""
+                        }
+                      ]
+                    },
+                    "aspects": [
+                      "score-data"
+                    ],
+                    "comparison": "json-value-equal",
+                    "evaluator": "host"
+                  }
+                ],
+                "candidateCount": 1,
+                "engineCapabilityId": "cap-tone-fixture",
+                "offerId": "offer-tone"
+              },
+              "requestBytesBase64": "ewogICJpZCI6ICJyZXF1ZXN0LXRvbmUiLAogICJiYXNlQ29udGV4dElkIjogImN0eC1iYXNlIiwKICAib3BlcmF0aW9uIjogImdlbmVyYXRlIiwKICAib3V0cHV0TW9kZSI6ICJhdWRpbyIsCiAgInNjb3BlIjogewogICAgImtpbmQiOiAicHJvamVjdCIsCiAgICAidGFyZ2V0IjogewogICAgICAiY29udGV4dElkIjogImN0eC1iYXNlIiwKICAgICAgIndob2xlUHJvamVjdCI6IHRydWUKICAgIH0sCiAgICAicmVhZENvbnRleHQiOiBbXSwKICAgICJwcm90ZWN0ZWQiOiBbXQogIH0sCiAgInByb21wdCI6IHsKICAgICJ0ZXh0IjogIkNyZWF0ZSBvbmUgc2Vjb25kIG9mIEE0IGFzIGFuIGlzb2xhdGVkIFBDTSB0b25lLiBTdXBwbHkgYW4gYWNvdXN0aWMgbm90ZSBhbmQgd2F2ZWZvcm0gdGhhdCBwZXJtaXQgYSBsYXRlciBwaXRjaCBzaGlmdC4gUHJlc2VydmUgdGhlIFNjb3JlLiBUaGlzIGlzIGEgc3ludGhldGljIHNwZWNpZmljYXRpb24gZXhhbXBsZSwgbm90IGEgc2luZ2VyIHJlcXVlc3QuIiwKICAgICJsYW5ndWFnZSI6ICJlbiIKICB9LAogICJjb25kaXRpb25pbmciOiBbXSwKICAib3V0cHV0UmVxdWlyZW1lbnRzIjogWwogICAgewogICAgICAiaWQiOiAib3V0cHV0LWF1ZGlvIiwKICAgICAgInByaW9yaXR5IjogInJlcXVpcmVkIiwKICAgICAgImtpbmQiOiAiYXVkaW8iLAogICAgICAiZ3JhbnVsYXJpdHkiOiAibm90ZSIsCiAgICAgICJjb3ZlcmFnZSI6ICJjb21wbGV0ZSIsCiAgICAgICJhdWRpb0Zvcm1hdCI6IHsKICAgICAgICAiY29udGFpbmVyIjogIndhdiIsCiAgICAgICAgInNhbXBsZUZvcm1hdCI6ICJwY20tczE2bGUiLAogICAgICAgICJzYW1wbGVSYXRlSHoiOiA0ODAwMCwKICAgICAgICAiY2hhbm5lbHMiOiAxCiAgICAgIH0KICAgIH0KICBdLAogICJlZGl0UmVxdWlyZW1lbnRzIjogWwogICAgewogICAgICAiaWQiOiAiZWRpdC1waXRjaCIsCiAgICAgICJwcmlvcml0eSI6ICJyZXF1aXJlZCIsCiAgICAgICJvdXRwdXRSZXF1aXJlbWVudElkIjogIm91dHB1dC1hdWRpbyIsCiAgICAgICJhY3Rpb24iOiAicGl0Y2gtc2hpZnQiLAogICAgICAibWV0aG9kIjogInB1YmxpYy1kc3AiLAogICAgICAibWF0ZXJpYWxEb21haW4iOiAibW9ub3Bob25pYyIsCiAgICAgICJjb3ZlcmFnZSI6ICJjb21wbGV0ZSIKICAgIH0KICBdLAogICJjb25zdHJhaW50cyI6IFsKICAgIHsKICAgICAgImlkIjogImtlZXAtc2NvcmUiLAogICAgICAicHJpb3JpdHkiOiAicmVxdWlyZWQiLAogICAgICAia2luZCI6ICJwcmVzZXJ2ZSIsCiAgICAgICJjcml0ZXJpb24iOiAiS2VlcCBhbGwgU2NvcmUgSlNPTiB2YWx1ZXMgdW5jaGFuZ2VkLiIsCiAgICAgICJzZWxlY3Rpb24iOiB7CiAgICAgICAgImNvbnRleHRJZCI6ICJjdHgtYmFzZSIsCiAgICAgICAgImpzb25Qb2ludGVycyI6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgImRvY3VtZW50IjogInNjb3JlIiwKICAgICAgICAgICAgInBvaW50ZXIiOiAiIgogICAgICAgICAgfQogICAgICAgIF0KICAgICAgfSwKICAgICAgImFzcGVjdHMiOiBbCiAgICAgICAgInNjb3JlLWRhdGEiCiAgICAgIF0sCiAgICAgICJjb21wYXJpc29uIjogImpzb24tdmFsdWUtZXF1YWwiLAogICAgICAiZXZhbHVhdG9yIjogImhvc3QiCiAgICB9CiAgXSwKICAiY2FuZGlkYXRlQ291bnQiOiAxLAogICJlbmdpbmVDYXBhYmlsaXR5SWQiOiAiY2FwLXRvbmUtZml4dHVyZSIsCiAgIm9mZmVySWQiOiAib2ZmZXItdG9uZSIKfQo=",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "requestByteLength": 1727,
+              "requestProject": {
+                "uri": "../examples/04-request-and-staged-candidate.ostfp",
+                "sha256": "6d9c3b54f4b8812230cacf79f5aa08e65f61d48b0ec7eac9e71f9640b14fb28e",
+                "byteLength": 10752,
+                "mediaType": "application/vnd.ostf-project+zip"
+              }
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-accepted",
+            "operation": "submission",
+            "payload": {
+              "disposition": "accepted",
+              "job": {
+                "jobId": "job-tone-example",
+                "requestId": "request-tone",
+                "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+                "sequence": 0,
+                "state": "queued",
+                "cancellationRequested": false,
+                "candidateIds": []
+              },
+              "engineCapability": {
+                "id": "cap-tone-fixture",
+                "engine": {
+                  "id": "org.ostf.example.synthetic-tone",
+                  "version": "1.0.0"
+                },
+                "declarationBasis": "authored-fixture",
+                "description": "Illustrative contract data; no installed or executed AI engine is asserted.",
+                "offers": [
+                  {
+                    "id": "offer-tone",
+                    "operations": [
+                      "generate",
+                      "regenerate",
+                      "transform"
+                    ],
+                    "outputModes": [
+                      "audio"
+                    ],
+                    "materialDomains": [
+                      "monophonic"
+                    ],
+                    "conditioningKinds": [
+                      "audio",
+                      "score"
+                    ],
+                    "outputKinds": [
+                      "audio"
+                    ],
+                    "granularities": [
+                      "part",
+                      "note"
+                    ],
+                    "editSupport": [
+                      {
+                        "action": "pitch-shift",
+                        "methods": [
+                          "public-dsp"
+                        ],
+                        "granularities": [
+                          "part",
+                          "note"
+                        ],
+                        "limitations": [
+                          "A supported processor is required; this fixture does not supply or execute one."
+                        ]
+                      }
+                    ],
+                    "constraintKinds": [
+                      "preserve",
+                      "boundary"
+                    ],
+                    "audioFormats": [
+                      {
+                        "container": "wav",
+                        "sampleFormat": "pcm-s16le",
+                        "sampleRateHz": 48000,
+                        "channels": 1
+                      }
+                    ],
+                    "maxCandidateCount": 1,
+                    "maxDurationSeconds": 1,
+                    "limitations": [
+                      "Synthetic tone examples only; no vocal, polyphonic or timbre identity capability is claimed."
+                    ]
+                  }
+                ]
+              },
+              "offerId": "offer-tone"
+            },
+            "inReplyTo": "message-submit-tone"
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-running",
+            "operation": "jobState",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestId": "request-tone",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "sequence": 1,
+              "state": "running",
+              "cancellationRequested": false,
+              "candidateIds": []
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-status-request",
+            "operation": "statusRequest",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "afterSequence": 1
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-candidate-state",
+            "operation": "jobState",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestId": "request-tone",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "sequence": 2,
+              "state": "running",
+              "cancellationRequested": false,
+              "candidateIds": [
+                "candidate-tone"
+              ]
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-candidate-publication",
+            "operation": "candidate",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestId": "request-tone",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "publishedAtSequence": 2,
+              "candidate": {
+                "id": "candidate-tone",
+                "requestId": "request-tone",
+                "engineCapabilityId": "cap-tone-fixture",
+                "offerId": "offer-tone",
+                "baseContextId": "ctx-base",
+                "outputContextId": "ctx-output",
+                "origin": {
+                  "kind": "authored-fixture",
+                  "description": "Hand-authored expected contract outcome with an original synthetic WAV; no AI inference or processor verification was performed."
+                },
+                "outputs": [
+                  {
+                    "id": "result-audio",
+                    "requirementId": "output-audio",
+                    "selection": {
+                      "contextId": "ctx-output",
+                      "entities": [
+                        {
+                          "domain": "audio",
+                          "type": "object",
+                          "id": "object-tone"
+                        }
+                      ]
+                    },
+                    "coverage": {
+                      "granularity": "note",
+                      "status": "complete",
+                      "universe": {
+                        "contextId": "ctx-output",
+                        "entities": [
+                          {
+                            "domain": "audio",
+                            "type": "object",
+                            "id": "object-tone"
+                          }
+                        ]
+                      },
+                      "covered": [
+                        {
+                          "contextId": "ctx-output",
+                          "entities": [
+                            {
+                              "domain": "audio",
+                              "type": "object",
+                              "id": "object-tone"
+                            }
+                          ]
+                        }
+                      ],
+                      "gaps": []
+                    },
+                    "description": "One generated acoustic note with an actual waveform and explicit playback region."
+                  }
+                ],
+                "assessments": [
+                  {
+                    "id": "assessment-audio",
+                    "requirementId": "output-audio",
+                    "status": "met",
+                    "basis": "authored-fixture",
+                    "detail": "Authored example of a supplied PCM waveform and its note-level public representation."
+                  },
+                  {
+                    "id": "assessment-pitch",
+                    "requirementId": "edit-pitch",
+                    "status": "met",
+                    "basis": "authored-fixture",
+                    "detail": "Illustrative public-representation eligibility; no pitch-rendering test was performed."
+                  },
+                  {
+                    "id": "assessment-keep-score",
+                    "requirementId": "keep-score",
+                    "status": "met",
+                    "basis": "authored-fixture",
+                    "detail": "Expected authored state. The output was constructed from the same Score data; no independent validation was executed."
+                  }
+                ],
+                "editabilityClaims": [
+                  {
+                    "id": "claim-pitch",
+                    "requirementId": "edit-pitch",
+                    "outputId": "result-audio",
+                    "action": "pitch-shift",
+                    "method": "public-dsp",
+                    "materialDomain": "monophonic",
+                    "availability": "available",
+                    "targets": {
+                      "contextId": "ctx-output",
+                      "entities": [
+                        {
+                          "domain": "audio",
+                          "type": "object",
+                          "id": "object-tone"
+                        }
+                      ]
+                    },
+                    "coverage": {
+                      "granularity": "note",
+                      "status": "complete",
+                      "universe": {
+                        "contextId": "ctx-output",
+                        "entities": [
+                          {
+                            "domain": "audio",
+                            "type": "object",
+                            "id": "object-tone"
+                          }
+                        ]
+                      },
+                      "covered": [
+                        {
+                          "contextId": "ctx-output",
+                          "entities": [
+                            {
+                              "domain": "audio",
+                              "type": "object",
+                              "id": "object-tone"
+                            }
+                          ]
+                        }
+                      ],
+                      "gaps": []
+                    },
+                    "evidence": {
+                      "kind": "public-representations",
+                      "selection": {
+                        "contextId": "ctx-output",
+                        "entities": [
+                          {
+                            "domain": "audio",
+                            "type": "representation",
+                            "id": "wave-tone"
+                          }
+                        ]
+                      },
+                      "detail": "A real independently represented synthetic tone is present. Availability describes this authored example contract, not a measured application result."
+                    },
+                    "limitations": [
+                      "Requires a processor supporting Audio Model pitch-shift. No DSP implementation or execution is included."
+                    ]
+                  }
+                ],
+                "reproducibility": "stored-output-only"
+              },
+              "resultProject": {
+                "uri": "../examples/12-candidate-delivery.ostfp",
+                "sha256": "d48d947c8300ed5176330f7e1f45aa68bb184e45e118ab6c41b670e5642c6f52",
+                "byteLength": 14538,
+                "mediaType": "application/vnd.ostf-project+zip"
+              }
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-succeeded",
+            "operation": "jobState",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestId": "request-tone",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "sequence": 3,
+              "state": "succeeded",
+              "cancellationRequested": false,
+              "candidateIds": [
+                "candidate-tone"
+              ]
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-replayed",
+            "operation": "submission",
+            "payload": {
+              "disposition": "replayed",
+              "job": {
+                "jobId": "job-tone-example",
+                "requestId": "request-tone",
+                "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+                "sequence": 3,
+                "state": "succeeded",
+                "cancellationRequested": false,
+                "candidateIds": [
+                  "candidate-tone"
+                ]
+              },
+              "engineCapability": {
+                "id": "cap-tone-fixture",
+                "engine": {
+                  "id": "org.ostf.example.synthetic-tone",
+                  "version": "1.0.0"
+                },
+                "declarationBasis": "authored-fixture",
+                "description": "Illustrative contract data; no installed or executed AI engine is asserted.",
+                "offers": [
+                  {
+                    "id": "offer-tone",
+                    "operations": [
+                      "generate",
+                      "regenerate",
+                      "transform"
+                    ],
+                    "outputModes": [
+                      "audio"
+                    ],
+                    "materialDomains": [
+                      "monophonic"
+                    ],
+                    "conditioningKinds": [
+                      "audio",
+                      "score"
+                    ],
+                    "outputKinds": [
+                      "audio"
+                    ],
+                    "granularities": [
+                      "part",
+                      "note"
+                    ],
+                    "editSupport": [
+                      {
+                        "action": "pitch-shift",
+                        "methods": [
+                          "public-dsp"
+                        ],
+                        "granularities": [
+                          "part",
+                          "note"
+                        ],
+                        "limitations": [
+                          "A supported processor is required; this fixture does not supply or execute one."
+                        ]
+                      }
+                    ],
+                    "constraintKinds": [
+                      "preserve",
+                      "boundary"
+                    ],
+                    "audioFormats": [
+                      {
+                        "container": "wav",
+                        "sampleFormat": "pcm-s16le",
+                        "sampleRateHz": 48000,
+                        "channels": 1
+                      }
+                    ],
+                    "maxCandidateCount": 1,
+                    "maxDurationSeconds": 1,
+                    "limitations": [
+                      "Synthetic tone examples only; no vocal, polyphonic or timbre identity capability is claimed."
+                    ]
+                  }
+                ]
+              },
+              "offerId": "offer-tone"
+            },
+            "inReplyTo": "message-submit-tone"
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-late-cancel",
+            "operation": "cancel",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "reason": "An example of cancellation arriving after the terminal commit."
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "normal-already-terminal",
+            "operation": "cancellation",
+            "payload": {
+              "disposition": "already-terminal",
+              "job": {
+                "jobId": "job-tone-example",
+                "requestId": "request-tone",
+                "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+                "sequence": 3,
+                "state": "succeeded",
+                "cancellationRequested": false,
+                "candidateIds": [
+                  "candidate-tone"
+                ]
+              }
+            },
+            "inReplyTo": "normal-late-cancel"
+          }
+        ]
+      },
+      {
+        "id": "alternative-cancellation",
+        "description": "Alternative continuation of the same initial submission. An acknowledgement is nonterminal; the later cancelled snapshot is final.",
+        "messages": [
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "cancel-accepted",
+            "operation": "submission",
+            "payload": {
+              "disposition": "accepted",
+              "job": {
+                "jobId": "job-tone-example",
+                "requestId": "request-tone",
+                "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+                "sequence": 0,
+                "state": "queued",
+                "cancellationRequested": false,
+                "candidateIds": []
+              },
+              "engineCapability": {
+                "id": "cap-tone-fixture",
+                "engine": {
+                  "id": "org.ostf.example.synthetic-tone",
+                  "version": "1.0.0"
+                },
+                "declarationBasis": "authored-fixture",
+                "description": "Illustrative contract data; no installed or executed AI engine is asserted.",
+                "offers": [
+                  {
+                    "id": "offer-tone",
+                    "operations": [
+                      "generate",
+                      "regenerate",
+                      "transform"
+                    ],
+                    "outputModes": [
+                      "audio"
+                    ],
+                    "materialDomains": [
+                      "monophonic"
+                    ],
+                    "conditioningKinds": [
+                      "audio",
+                      "score"
+                    ],
+                    "outputKinds": [
+                      "audio"
+                    ],
+                    "granularities": [
+                      "part",
+                      "note"
+                    ],
+                    "editSupport": [
+                      {
+                        "action": "pitch-shift",
+                        "methods": [
+                          "public-dsp"
+                        ],
+                        "granularities": [
+                          "part",
+                          "note"
+                        ],
+                        "limitations": [
+                          "A supported processor is required; this fixture does not supply or execute one."
+                        ]
+                      }
+                    ],
+                    "constraintKinds": [
+                      "preserve",
+                      "boundary"
+                    ],
+                    "audioFormats": [
+                      {
+                        "container": "wav",
+                        "sampleFormat": "pcm-s16le",
+                        "sampleRateHz": 48000,
+                        "channels": 1
+                      }
+                    ],
+                    "maxCandidateCount": 1,
+                    "maxDurationSeconds": 1,
+                    "limitations": [
+                      "Synthetic tone examples only; no vocal, polyphonic or timbre identity capability is claimed."
+                    ]
+                  }
+                ]
+              },
+              "offerId": "offer-tone"
+            },
+            "inReplyTo": "message-submit-tone"
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "cancel-running",
+            "operation": "jobState",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestId": "request-tone",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "sequence": 1,
+              "state": "running",
+              "cancellationRequested": false,
+              "candidateIds": []
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "cancel-request",
+            "operation": "cancel",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "reason": "Illustrative user cancellation; no request was actually transmitted."
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "cancel-acknowledgement",
+            "operation": "cancellation",
+            "payload": {
+              "disposition": "requested",
+              "job": {
+                "jobId": "job-tone-example",
+                "requestId": "request-tone",
+                "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+                "sequence": 2,
+                "state": "running",
+                "cancellationRequested": true,
+                "candidateIds": []
+              }
+            },
+            "inReplyTo": "cancel-request"
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "cancel-terminal",
+            "operation": "jobState",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestId": "request-tone",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "sequence": 3,
+              "state": "cancelled",
+              "cancellationRequested": true,
+              "candidateIds": []
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "cancel-replayed",
+            "operation": "submission",
+            "payload": {
+              "disposition": "replayed",
+              "job": {
+                "jobId": "job-tone-example",
+                "requestId": "request-tone",
+                "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+                "sequence": 3,
+                "state": "cancelled",
+                "cancellationRequested": true,
+                "candidateIds": []
+              },
+              "engineCapability": {
+                "id": "cap-tone-fixture",
+                "engine": {
+                  "id": "org.ostf.example.synthetic-tone",
+                  "version": "1.0.0"
+                },
+                "declarationBasis": "authored-fixture",
+                "description": "Illustrative contract data; no installed or executed AI engine is asserted.",
+                "offers": [
+                  {
+                    "id": "offer-tone",
+                    "operations": [
+                      "generate",
+                      "regenerate",
+                      "transform"
+                    ],
+                    "outputModes": [
+                      "audio"
+                    ],
+                    "materialDomains": [
+                      "monophonic"
+                    ],
+                    "conditioningKinds": [
+                      "audio",
+                      "score"
+                    ],
+                    "outputKinds": [
+                      "audio"
+                    ],
+                    "granularities": [
+                      "part",
+                      "note"
+                    ],
+                    "editSupport": [
+                      {
+                        "action": "pitch-shift",
+                        "methods": [
+                          "public-dsp"
+                        ],
+                        "granularities": [
+                          "part",
+                          "note"
+                        ],
+                        "limitations": [
+                          "A supported processor is required; this fixture does not supply or execute one."
+                        ]
+                      }
+                    ],
+                    "constraintKinds": [
+                      "preserve",
+                      "boundary"
+                    ],
+                    "audioFormats": [
+                      {
+                        "container": "wav",
+                        "sampleFormat": "pcm-s16le",
+                        "sampleRateHz": 48000,
+                        "channels": 1
+                      }
+                    ],
+                    "maxCandidateCount": 1,
+                    "maxDurationSeconds": 1,
+                    "limitations": [
+                      "Synthetic tone examples only; no vocal, polyphonic or timbre identity capability is claimed."
+                    ]
+                  }
+                ]
+              },
+              "offerId": "offer-tone"
+            },
+            "inReplyTo": "message-submit-tone"
+          }
+        ]
+      },
+      {
+        "id": "alternative-failure",
+        "description": "Alternative continuation of the same initial submission; failure includes an error diagnostic and cannot later become running.",
+        "messages": [
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "failure-accepted",
+            "operation": "submission",
+            "payload": {
+              "disposition": "accepted",
+              "job": {
+                "jobId": "job-tone-example",
+                "requestId": "request-tone",
+                "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+                "sequence": 0,
+                "state": "queued",
+                "cancellationRequested": false,
+                "candidateIds": []
+              },
+              "engineCapability": {
+                "id": "cap-tone-fixture",
+                "engine": {
+                  "id": "org.ostf.example.synthetic-tone",
+                  "version": "1.0.0"
+                },
+                "declarationBasis": "authored-fixture",
+                "description": "Illustrative contract data; no installed or executed AI engine is asserted.",
+                "offers": [
+                  {
+                    "id": "offer-tone",
+                    "operations": [
+                      "generate",
+                      "regenerate",
+                      "transform"
+                    ],
+                    "outputModes": [
+                      "audio"
+                    ],
+                    "materialDomains": [
+                      "monophonic"
+                    ],
+                    "conditioningKinds": [
+                      "audio",
+                      "score"
+                    ],
+                    "outputKinds": [
+                      "audio"
+                    ],
+                    "granularities": [
+                      "part",
+                      "note"
+                    ],
+                    "editSupport": [
+                      {
+                        "action": "pitch-shift",
+                        "methods": [
+                          "public-dsp"
+                        ],
+                        "granularities": [
+                          "part",
+                          "note"
+                        ],
+                        "limitations": [
+                          "A supported processor is required; this fixture does not supply or execute one."
+                        ]
+                      }
+                    ],
+                    "constraintKinds": [
+                      "preserve",
+                      "boundary"
+                    ],
+                    "audioFormats": [
+                      {
+                        "container": "wav",
+                        "sampleFormat": "pcm-s16le",
+                        "sampleRateHz": 48000,
+                        "channels": 1
+                      }
+                    ],
+                    "maxCandidateCount": 1,
+                    "maxDurationSeconds": 1,
+                    "limitations": [
+                      "Synthetic tone examples only; no vocal, polyphonic or timbre identity capability is claimed."
+                    ]
+                  }
+                ]
+              },
+              "offerId": "offer-tone"
+            },
+            "inReplyTo": "message-submit-tone"
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "failure-terminal",
+            "operation": "jobState",
+            "payload": {
+              "jobId": "job-tone-example",
+              "requestId": "request-tone",
+              "requestSha256": "44dd88455f685ac004406c110f010786c9f65f1c88ddc8dd838d8ad42141b223",
+              "sequence": 1,
+              "state": "failed",
+              "cancellationRequested": false,
+              "candidateIds": [],
+              "diagnostics": [
+                {
+                  "code": "INTERNAL_ERROR",
+                  "severity": "error",
+                  "message": "Authored example terminal failure; no actual engine run occurred."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "unsupported-contract-rejected",
+        "description": "A different frozen request from example 10 cannot be executed by its selected offer; rejection creates no job.",
+        "messages": [
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "unsupported-submit",
+            "operation": "submit",
+            "payload": {
+              "idempotencyKey": "idempotency-unsupported-v1",
+              "request": {
+                "id": "request-unsupported-lyrics",
+                "baseContextId": "ctx-unmet-base",
+                "operation": "generate",
+                "outputMode": "audio",
+                "scope": {
+                  "kind": "project",
+                  "target": {
+                    "contextId": "ctx-unmet-base",
+                    "wholeProject": true
+                  },
+                  "readContext": [],
+                  "protected": []
+                },
+                "prompt": {
+                  "text": "Generate an audio result that supports later lyric replacement, using the selected tone-only offer.",
+                  "language": "en"
+                },
+                "conditioning": [],
+                "outputRequirements": [
+                  {
+                    "id": "output-audio",
+                    "priority": "required",
+                    "kind": "audio",
+                    "granularity": "note",
+                    "coverage": "complete",
+                    "audioFormat": {
+                      "container": "wav",
+                      "sampleFormat": "pcm-s16le",
+                      "sampleRateHz": 48000,
+                      "channels": 1
+                    }
+                  }
+                ],
+                "editRequirements": [
+                  {
+                    "id": "edit-lyrics-unsupported",
+                    "priority": "required",
+                    "outputRequirementId": "output-audio",
+                    "action": "lyrics-replace",
+                    "method": "engine-resynthesis",
+                    "materialDomain": "monophonic",
+                    "coverage": "complete"
+                  }
+                ],
+                "constraints": [],
+                "candidateCount": 1,
+                "engineCapabilityId": "cap-stateful-fixture",
+                "offerId": "offer-stateful"
+              },
+              "requestBytesBase64": "ewogICJpZCI6ICJyZXF1ZXN0LXVuc3VwcG9ydGVkLWx5cmljcyIsCiAgImJhc2VDb250ZXh0SWQiOiAiY3R4LXVubWV0LWJhc2UiLAogICJvcGVyYXRpb24iOiAiZ2VuZXJhdGUiLAogICJvdXRwdXRNb2RlIjogImF1ZGlvIiwKICAic2NvcGUiOiB7CiAgICAia2luZCI6ICJwcm9qZWN0IiwKICAgICJ0YXJnZXQiOiB7CiAgICAgICJjb250ZXh0SWQiOiAiY3R4LXVubWV0LWJhc2UiLAogICAgICAid2hvbGVQcm9qZWN0IjogdHJ1ZQogICAgfSwKICAgICJyZWFkQ29udGV4dCI6IFtdLAogICAgInByb3RlY3RlZCI6IFtdCiAgfSwKICAicHJvbXB0IjogewogICAgInRleHQiOiAiR2VuZXJhdGUgYW4gYXVkaW8gcmVzdWx0IHRoYXQgc3VwcG9ydHMgbGF0ZXIgbHlyaWMgcmVwbGFjZW1lbnQsIHVzaW5nIHRoZSBzZWxlY3RlZCB0b25lLW9ubHkgb2ZmZXIuIiwKICAgICJsYW5ndWFnZSI6ICJlbiIKICB9LAogICJjb25kaXRpb25pbmciOiBbXSwKICAib3V0cHV0UmVxdWlyZW1lbnRzIjogWwogICAgewogICAgICAiaWQiOiAib3V0cHV0LWF1ZGlvIiwKICAgICAgInByaW9yaXR5IjogInJlcXVpcmVkIiwKICAgICAgImtpbmQiOiAiYXVkaW8iLAogICAgICAiZ3JhbnVsYXJpdHkiOiAibm90ZSIsCiAgICAgICJjb3ZlcmFnZSI6ICJjb21wbGV0ZSIsCiAgICAgICJhdWRpb0Zvcm1hdCI6IHsKICAgICAgICAiY29udGFpbmVyIjogIndhdiIsCiAgICAgICAgInNhbXBsZUZvcm1hdCI6ICJwY20tczE2bGUiLAogICAgICAgICJzYW1wbGVSYXRlSHoiOiA0ODAwMCwKICAgICAgICAiY2hhbm5lbHMiOiAxCiAgICAgIH0KICAgIH0KICBdLAogICJlZGl0UmVxdWlyZW1lbnRzIjogWwogICAgewogICAgICAiaWQiOiAiZWRpdC1seXJpY3MtdW5zdXBwb3J0ZWQiLAogICAgICAicHJpb3JpdHkiOiAicmVxdWlyZWQiLAogICAgICAib3V0cHV0UmVxdWlyZW1lbnRJZCI6ICJvdXRwdXQtYXVkaW8iLAogICAgICAiYWN0aW9uIjogImx5cmljcy1yZXBsYWNlIiwKICAgICAgIm1ldGhvZCI6ICJlbmdpbmUtcmVzeW50aGVzaXMiLAogICAgICAibWF0ZXJpYWxEb21haW4iOiAibW9ub3Bob25pYyIsCiAgICAgICJjb3ZlcmFnZSI6ICJjb21wbGV0ZSIKICAgIH0KICBdLAogICJjb25zdHJhaW50cyI6IFtdLAogICJjYW5kaWRhdGVDb3VudCI6IDEsCiAgImVuZ2luZUNhcGFiaWxpdHlJZCI6ICJjYXAtc3RhdGVmdWwtZml4dHVyZSIsCiAgIm9mZmVySWQiOiAib2ZmZXItc3RhdGVmdWwiCn0K",
+              "requestSha256": "cbf258e9b8ccc6f326eef81c1e9b0dd9d4ca664724d2cc4b719d835af022f6ac",
+              "requestByteLength": 1227,
+              "requestProject": {
+                "uri": "../examples/10-required-editability-unavailable.ostfp",
+                "sha256": "1651bd9466a9650a073de50c180f71713fb27e4b016922a1a1f22f227a7294bc",
+                "byteLength": 10678,
+                "mediaType": "application/vnd.ostf-project+zip"
+              }
+            }
+          },
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "unsupported-rejected",
+            "operation": "submission",
+            "payload": {
+              "disposition": "rejected",
+              "requestId": "request-unsupported-lyrics",
+              "requestSha256": "cbf258e9b8ccc6f326eef81c1e9b0dd9d4ca664724d2cc4b719d835af022f6ac",
+              "diagnostics": [
+                {
+                  "code": "CAPABILITY_UNSUPPORTED",
+                  "severity": "error",
+                  "message": "The exact selected offer does not declare lyric replacement; no job is created.",
+                  "requirementIds": [
+                    "edit-lyrics-unsupported"
+                  ]
+                }
+              ]
+            },
+            "inReplyTo": "unsupported-submit"
+          }
+        ]
+      },
+      {
+        "id": "diagnostic-only",
+        "description": "A diagnostic describes a problem and does not modify music or job state.",
+        "messages": [
+          {
+            "protocol": "OSTF-Generation-Exchange",
+            "protocolVersion": "1.0.0",
+            "messageId": "message-idempotency-diagnostic",
+            "operation": "diagnostic",
+            "payload": {
+              "diagnostics": [
+                {
+                  "code": "IDEMPOTENCY_CONFLICT",
+                  "severity": "error",
+                  "message": "Illustrative standalone diagnostic for a retained key presented with different request/project byte identities. The conflicting input is intentionally not included as a conforming example."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inheritedExamples": {
+    "archive": "inherited/OSTF_5.2.0_GitHub_Release.zip",
+    "description": "The original 5.2 distribution preserves its full historical sample collection unchanged. It is not falsely relabelled or re-verified as a 5.3 test suite."
+  }
+}
