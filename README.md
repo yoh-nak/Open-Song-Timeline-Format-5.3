@@ -1,5 +1,22 @@
 # Open Song Timeline Format 5.3.0
 
+> [!IMPORTANT]
+> **The current OSTF specification and SDK documentation have moved.**
+>
+> The [official Open Song Timeline Format repository](https://github.com/yoh-nak/Open-Song-Timeline-Format) is the permanent home for OSTF 6.0 and later. The specification, schemas, SDK, developer documentation, and examples will continue to be maintained together in that repository. Future specification and SDK releases will also be published there.
+>
+> - [Find the current OSTF specification](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-demo-songs)
+> - [Explore the OSTF SDK and developer documentation](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-developer-resources)
+> - [Browse official specification and SDK releases](https://github.com/yoh-nak/Open-Song-Timeline-Format/releases)
+>
+> This page remains available as a historical reference for **OSTF 5.3.0**, including the original Generative Music profile, Generation Exchange protocol, and release examples.
+
+## ☕ Support OSTF on Buy Me a Coffee
+
+**[Buy me a coffee to support OSTF development](https://buymeacoffee.com/yohsukenak)**
+
+OSTF is an open specification by Yohsuke Nakano. If you use it to exchange editable music, carry lyrics and performance data alongside generated audio, or build music production tools, consider supporting its independent development. Your contribution helps fund ongoing work on the open specification, SDK, illustrated guides, and runnable examples.
+
 ## Editable Generative Music
 
 **Official written specification · 2026-11-26 · Tag `v5.3.0`**
@@ -11,7 +28,7 @@ An engine can generate a melody with sung audio and deliver it inside an `.ostfp
 ### Start here
 
 - [日本語実装マニュアル](docs/COMPLETE_MANUAL.ja.md)
-- [Current specification](docs/SPECIFICATION.md)
+- [OSTF 5.3 specification](docs/SPECIFICATION.md)
 - [Complete integrated normative manual](docs/COMPLETE_MANUAL.md)
 - [Generative Music Profile](docs/GENERATIVE_MUSIC.md)
 - [Editable output contracts](docs/EDITABILITY.md)
@@ -80,7 +97,3 @@ The first writes the parameter reference and schema coverage inventory. The seco
 Extract the release ZIP to a repository root while preserving `docs`, `schema`, `examples`, `inherited` and `tools`. Use tag **`v5.3.0`** and [RELEASE_NOTES.md](RELEASE_NOTES.md) for the release text. GitHub upload, commit and Release creation are separate publication actions.
 
 Publisher-controlled specification, schemas and original examples: **CC0 1.0**, [LICENSE](LICENSE). Original documentation-generation code: **MIT**, [LICENSE-CODE](LICENSE-CODE). See [LICENSE-POLICY.md](LICENSE-POLICY.md) and [NOTICE.md](NOTICE.md).
-
-### Support development
-
-OSTF is an open specification by Yohsuke Nakano. Support continued development at [Buy Me a Coffee](https://buymeacoffee.com/yohsukenak).
